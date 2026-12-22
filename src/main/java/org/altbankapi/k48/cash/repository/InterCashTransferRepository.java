@@ -4,7 +4,7 @@ package org.altbankapi.k48.cash.repository;
 import org.altbankapi.k48.cash.entity.InterCashTransfer;
 import org.altbankapi.k48.cash.entity.id.InterCashTransferId;
 import org.altbankapi.k48.cash.repository.spec.InterCashTransferSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 /**

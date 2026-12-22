@@ -4,7 +4,7 @@ package org.altbankapi.k48.eod.repository;
 import org.altbankapi.k48.eod.entity.InterestJournal;
 import org.altbankapi.k48.eod.entity.id.InterestJournalId;
 import org.altbankapi.k48.eod.repository.spec.InterestJournalSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 /**

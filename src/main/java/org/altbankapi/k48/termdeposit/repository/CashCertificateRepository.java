@@ -4,7 +4,7 @@ package org.altbankapi.k48.termdeposit.repository;
 import org.altbankapi.k48.termdeposit.entity.CashCertificate;
 import org.altbankapi.k48.termdeposit.entity.id.CashCertificateId;
 import org.altbankapi.k48.termdeposit.repository.spec.CashCertificateSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

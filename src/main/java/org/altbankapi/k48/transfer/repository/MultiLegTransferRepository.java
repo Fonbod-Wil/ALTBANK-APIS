@@ -3,7 +3,7 @@ package org.altbankapi.k48.transfer.repository;
 
 import org.altbankapi.k48.transfer.entity.MultiLegTransfer;
 import org.altbankapi.k48.transfer.repository.spec.MultiLegTransferSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import java.math.BigDecimal;

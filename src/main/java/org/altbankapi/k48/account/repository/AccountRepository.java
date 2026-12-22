@@ -6,7 +6,7 @@ import org.altbankapi.k48.account.entity.id.AccountId;
 import org.altbankapi.k48.account.repository.spec.AccountSpecifications;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

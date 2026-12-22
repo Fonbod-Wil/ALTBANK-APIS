@@ -4,7 +4,7 @@ package org.altbankapi.k48.moneyservice.repository;
 import org.altbankapi.k48.moneyservice.entity.MoneyGramOperation;
 import org.altbankapi.k48.moneyservice.entity.id.MoneyGramOperationId;
 import org.altbankapi.k48.moneyservice.repository.spec.MoneyGramOperationSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 /**

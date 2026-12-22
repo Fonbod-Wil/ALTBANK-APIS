@@ -3,7 +3,7 @@ package org.altbankapi.k48.user.repository;
 
 import org.altbankapi.k48.user.entity.BankUser;
 import org.altbankapi.k48.user.repository.spec.BankUserSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 /**

@@ -4,7 +4,7 @@ package org.altbankapi.k48.moneyservice.repository;
 import org.altbankapi.k48.moneyservice.entity.FlashCash;
 import org.altbankapi.k48.moneyservice.entity.id.FlashCashId;
 import org.altbankapi.k48.moneyservice.repository.spec.FlashCashSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

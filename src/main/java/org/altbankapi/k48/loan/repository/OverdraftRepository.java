@@ -4,7 +4,7 @@ package org.altbankapi.k48.loan.repository;
 import org.altbankapi.k48.loan.entity.Overdraft;
 import org.altbankapi.k48.loan.entity.id.OverdraftId;
 import org.altbankapi.k48.loan.repository.spec.OverdraftSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

@@ -4,7 +4,7 @@ package org.altbankapi.k48.termdeposit.repository;
 import org.altbankapi.k48.termdeposit.entity.TermDeposit;
 import org.altbankapi.k48.termdeposit.entity.id.TermDepositId;
 import org.altbankapi.k48.termdeposit.repository.spec.TermDepositSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

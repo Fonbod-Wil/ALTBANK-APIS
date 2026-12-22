@@ -3,7 +3,7 @@ package org.altbankapi.k48.moneyservice.repository;
 
 import org.altbankapi.k48.moneyservice.entity.FlashCashCustoms;
 import org.altbankapi.k48.moneyservice.repository.spec.FlashCashCustomsSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 /**

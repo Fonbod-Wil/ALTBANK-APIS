@@ -4,7 +4,7 @@ package org.altbankapi.k48.transfer.repository;
 import org.altbankapi.k48.transfer.entity.StandingOrder;
 import org.altbankapi.k48.transfer.entity.id.StandingOrderId;
 import org.altbankapi.k48.transfer.repository.spec.StandingOrderSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 /**

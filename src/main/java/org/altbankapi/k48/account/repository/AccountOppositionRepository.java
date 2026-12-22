@@ -25,3 +25,4 @@ public interface AccountOppositionRepository extends JpaRepository<AccountOpposi
     /** Oppositions of one account, most recent first. */
     List<AccountOpposition> findByNumcpteAndCoddevAndCodageOrderByDteoppocpteDesc(String numcpte, String coddev, String codage);
 }
+

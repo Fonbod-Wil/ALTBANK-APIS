@@ -4,7 +4,7 @@ package org.altbankapi.k48.comex.repository;
 import org.altbankapi.k48.comex.entity.FreeBill;
 import org.altbankapi.k48.comex.entity.id.FreeBillId;
 import org.altbankapi.k48.comex.repository.spec.FreeBillSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

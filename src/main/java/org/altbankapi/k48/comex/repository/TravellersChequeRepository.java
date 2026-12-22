@@ -4,7 +4,7 @@ package org.altbankapi.k48.comex.repository;
 import org.altbankapi.k48.comex.entity.TravellersCheque;
 import org.altbankapi.k48.comex.entity.id.TravellersChequeId;
 import org.altbankapi.k48.comex.repository.spec.TravellersChequeSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

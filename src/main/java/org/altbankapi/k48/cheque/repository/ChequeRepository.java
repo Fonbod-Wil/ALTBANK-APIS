@@ -6,7 +6,7 @@ import org.altbankapi.k48.cheque.entity.id.ChequeId;
 import org.altbankapi.k48.cheque.repository.spec.ChequeSpecifications;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

@@ -3,7 +3,7 @@ package org.altbankapi.k48.cheque.repository;
 
 import org.altbankapi.k48.cheque.entity.ChequeBook;
 import org.altbankapi.k48.cheque.repository.spec.ChequeBookSpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

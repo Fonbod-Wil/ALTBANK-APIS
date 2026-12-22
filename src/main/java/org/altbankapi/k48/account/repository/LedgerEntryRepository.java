@@ -4,7 +4,7 @@ package org.altbankapi.k48.account.repository;
 import org.altbankapi.k48.account.entity.LedgerEntry;
 import org.altbankapi.k48.account.entity.id.LedgerEntryId;
 import org.altbankapi.k48.account.repository.spec.LedgerEntrySpecifications;
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.altbankapi.k48.common.dto.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Repository;
