@@ -1,0 +1,17 @@
+# Run with SPRING_PROFILES_ACTIVE=dev on your own machine only.
+server:
+  address: 127.0.0.1
+
+altbank:
+  security:
+    store: memory
+    jwt:
+      allow-ephemeral-key: true
+    expose-api-docs: true
+    bootstrap:
+      - user-code: ${DEV_USER_CODE}       # a real, not suspended UTILISATEUR.CODUTI
+        password-hash: ${DEV_PASSWORD_HASH:} # output of HashPassword
+    grants:
+      - user-code: ${DEV_USER_CODE}
+        roles: [ADMIN]
+        branches: ["*"]

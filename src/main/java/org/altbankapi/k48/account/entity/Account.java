@@ -4,16 +4,13 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import jakarta.persistence.*;
 import lombok.*;
-import org.hibernate.annotations.Immutable;
 import org.altbankapi.k48.account.entity.id.AccountId;
 
 /**
  * Maps table ALTBANK.COMPTES (63 columns). PK: NUMCPTE, CODDEV, CODAGE.
- * Read-only (@Immutable): Hibernate will not issue UPDATEs for this entity.
  */
 @Entity
 @Table(name = "COMPTES")
-@Immutable
 @IdClass(AccountId.class)
 @Getter
 @Setter

@@ -1,0 +1,6 @@
+# SPRING_PROFILES_ACTIVE=prod
+altbank:
+  security:
+    jwt:
+      private-key: ${JWT_PRIVATE_KEY}   # e.g. file:C:/altbank/keys/jwt-private.pem
+      public-key: ${JWT_PUBLIC_KEY}

@@ -22,7 +22,7 @@ spring:
 
   # Oracle datasource
   datasource:
-    url: ${DB_URL:jdbc:oracle:thin:@//172.19.10.29:1521/ALTBANK}
+    url: ${DB_URL:jdbc:oracle:thin:@172.19.10.29:1521/ALTBANK}
     username: ${DB_USERNAME:ALTBANK}
     password: ${DB_PASSWORD:}
     driver-class-name: oracle.jdbc.OracleDriver
@@ -117,3 +117,23 @@ logging:
     org.springframework.security: WARN
     org.hibernate.SQL: WARN
     org.hibernate.orm.jdbc.bind: WARN
+
+    altbank:
+      security:
+        store: jdbc                       # keep jdbc for shared / prod
+        role-profiles:
+          ADMIN:
+            - "ADSY"                      # replace with approved codes
+          STAFF:
+            - "CHAG"
+            - "GES1"
+            # … all approved staff codes
+          AUDITOR:
+            - "INSP"
+            # … approved auditor codes
+        all-branches-profiles:
+          - "ADSY"                        # only if confirmed as head-office
+        cors-allowed-origins: [ ]
+        expose-api-docs: false
+        # JWT_SECRET=YOUR_GENERATED_BASE64_SECRET
+        # JWT_EXPIRATION_MS=86400000

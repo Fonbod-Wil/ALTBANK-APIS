@@ -1,44 +1,23 @@
+
 package org.altbankapi.k48.common.dto.repository;
-
-
-import org.springframework.data.domain.Page;
-import org.springframework.data.domain.Pageable;
+ 
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.repository.NoRepositoryBean;
-import org.springframework.data.repository.Repository;
-
-import java.util.Optional;
-
+ 
 /**
- * Base contract of every ALT BANK JPA repository.
+ * Base contract of every ALT BANK JPA repository: full Spring Data JPA access
+ * (find, save, delete, flush) plus Specification queries.
  *
- * <p>The ALTBANK schema is the core banking system of record. An API repository must therefore
- * expose <b>reads only</b>: this interface deliberately extends the marker {@link Repository}
- * (not {@code JpaRepository}) so that {@code save}, {@code saveAll}, {@code delete} and
- * {@code deleteAll} do not exist on any repository. Only the methods below are exposed; Spring Data
- * routes them to {@code SimpleJpaRepository}.
- *
- * <p>There is also no unpaged {@code findAll()}: tables such as HISTORIQUE or OPERATIONS_CAISSES
- * hold millions of rows. Small reference tables expose an explicit
- * {@code findAllByOrderBy...()} method instead.
- *
- * <p>{@link JpaSpecificationExecutor} adds filtered queries (see each module's
- * {@code repository.spec} package). The one writable entity, {@code Transfer}, re-declares
- * {@code save} on its own repository.
- *
- * <p>Defence in depth: the database account used for read modules should hold SELECT privileges only.
+ * <p>These repositories write to the core banking schema. Call save and delete only from a
+ * service method annotated with {@code @Transactional}, after the business checks.
+ * Entities marked {@code @Immutable} can be inserted and deleted, but changes to an existing
+ * row are not written.
  *
  * @param <T>  entity type
- * @param <ID> primary key type (an {@code @IdClass} type for composite keys)
+ * @param <ID> primary key type
  */
 @NoRepositoryBean
-public interface JpaRepository<T, ID> extends Repository<T, ID>, JpaSpecificationExecutor<T> {
-
-    Optional<T> findById(ID id);
-
-    boolean existsById(ID id);
-
-    Page<T> findAll(Pageable pageable);
-
-    long count();
+public interface JpaRepository<T, ID>
+        extends org.springframework.data.jpa.repository.JpaRepository<T, ID>, JpaSpecificationExecutor<T> {
 }
+ 
